@@ -1,4 +1,6 @@
 # Lector — Natural Text-to-Speech Reader
+<img width="877" height="479" alt="Screenshot_4" src="https://github.com/user-attachments/assets/60218304-61b6-42c8-98da-4f94883a57ec" />
+<img width="294" height="320" alt="Screenshot_5" src="https://github.com/user-attachments/assets/535b382e-0bed-489b-8891-9249543154bb" />
 
 **Read selected text aloud with natural neural voices using a lightweight Windows desktop app or a browser extension.**
 
